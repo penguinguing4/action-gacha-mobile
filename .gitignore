@@ -1,0 +1,22 @@
+# Node
+node_modules/
+dist/
+
+# Vite local
+.vite/
+
+# Android/Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+*.iml
+.gradle/
+
+# iOS (あれば)
+ios/build/
+ios/Pods/
+
+# OS/IDE
+.DS_Store
+.idea/
